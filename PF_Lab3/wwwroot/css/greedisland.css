@@ -1,0 +1,35 @@
+/* Greed Island Modern Theme */
+body {
+    background: #f8fafc;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+.greed-island-navbar {
+    background: linear-gradient(90deg, #43cea2 0%, #185a9d 100%) !important;
+}
+.greed-island-navbar .navbar-brand, .greed-island-navbar .nav-link {
+    color: #fff !important;
+    font-weight: 500;
+}
+.greed-island-navbar .nav-link.active, .greed-island-navbar .nav-link:hover {
+    color: #ffd700 !important;
+}
+.greed-island-bg {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 2px 16px rgba(24,90,157,0.08);
+    padding: 2rem;
+    margin-top: 2rem;
+}
+.btn-primary, .btn-success, .btn-info, .btn-danger, .btn-secondary {
+    border-radius: 24px;
+    font-weight: 500;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+}
+.table th, .table td {
+    vertical-align: middle;
+}
+img {
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(24,90,157,0.10);
+}

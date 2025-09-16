@@ -1,0 +1,31 @@
+@model PF_Lab3.Models.Card
+@{
+    ViewData["Title"] = "Delete Card";
+}
+<h1 class="mb-4">Delete Card</h1>
+<div class="card shadow-sm p-4">
+    <h4 class="mb-3">Are you sure you want to delete this card?</h4>
+    <dl class="row mb-0">
+        <dt class="col-sm-3">Name</dt>
+        <dd class="col-sm-9 fw-semibold">@Model.Name</dd>
+        <dt class="col-sm-3">Rarity</dt>
+        <dd class="col-sm-9"><span class="badge bg-info text-dark">@Model.Rarity</span></dd>
+        <dt class="col-sm-3">Character Image</dt>
+        <dd class="col-sm-9">
+            @if (!string.IsNullOrEmpty(Model.CharacterImage)) {
+                <img src="@Model.CharacterImage" alt="@Model.Name" style="max-width:200px;" />
+            } else {
+                <span class="text-muted">No image</span>
+            }
+        </dd>
+        <dt class="col-sm-3">Description</dt>
+        <dd class="col-sm-9">@Model.Description</dd>
+    </dl>
+    <form asp-action="Delete" class="mt-4">
+        <input type="hidden" asp-for="Id" />
+        <div class="d-flex gap-2">
+            <button type="submit" class="btn btn-danger">Delete</button>
+            <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+        </div>
+    </form>
+</div>
